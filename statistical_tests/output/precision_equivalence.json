@@ -1,0 +1,380 @@
+{
+  "system_errors": "count as failures",
+  "summary": {
+    "q4_k_m": {
+      "decisions": {
+        "equivalent": 9,
+        "floor": 6,
+        "regression": 3,
+        "non-inferior": 3,
+        "inconclusive": 2,
+        "superior": 1
+      },
+      "equivalent": 15,
+      "non_inferior": 19,
+      "bootstrap_disagreements": [],
+      "ref_at_least_10pct": {
+        "n": 13,
+        "equivalent": 5,
+        "non_inferior": 9
+      }
+    },
+    "q8_0": {
+      "decisions": {
+        "equivalent": 13,
+        "floor": 7,
+        "non-inferior": 2,
+        "inconclusive": 1,
+        "regression": 1
+      },
+      "equivalent": 20,
+      "non_inferior": 22,
+      "bootstrap_disagreements": [],
+      "ref_at_least_10pct": {
+        "n": 13,
+        "equivalent": 9,
+        "non_inferior": 11
+      }
+    }
+  },
+  "pooled": {
+    "q4_k_m": {
+      "diff_pp": 0.34676110373321567,
+      "ci90": [
+        -0.2523599122818993,
+        0.9458821197483303
+      ],
+      "gee_or": 1.031713564699404,
+      "gee_ci95": [
+        0.9673137843125856,
+        1.1004008180666862
+      ]
+    },
+    "q8_0": {
+      "diff_pp": 0.3393832079091045,
+      "ci90": [
+        -0.14775477474511833,
+        0.8265211905633272
+      ],
+      "gee_or": 1.0310311356457456,
+      "gee_ci95": [
+        0.9784593426005356,
+        1.0864275666740146
+      ]
+    }
+  },
+  "flips": {
+    "q4_k_m": {
+      "regressions": 601,
+      "improvements": 648,
+      "flip_pct": 9.214991884314594,
+      "solved_regress_pct": 20.774282751469066,
+      "mcnemar_p": 0.19303351208170674,
+      "max_pair_flip_pct": 40.666666666666664
+    },
+    "q8_0": {
+      "regressions": 390,
+      "improvements": 436,
+      "flip_pct": 6.094141950715656,
+      "solved_regress_pct": 13.480815762184584,
+      "mcnemar_p": 0.11735339793299202,
+      "max_pair_flip_pct": 27.166666666666668
+    },
+    "replicate_16bit": {
+      "flip_pct": 3.9397963700752547,
+      "solved_regress_pct": 9.229173867957138
+    }
+  },
+  "webshop_graded": [
+    {
+      "model": "deepseek-r1-qwen",
+      "size": "1.5B",
+      "domain": "webshop",
+      "comparison": "q4_k_m",
+      "sr_ref": 0.0,
+      "sr_test": 0.0,
+      "diff_pp": 0.0,
+      "ci90_lo": 0.0,
+      "ci90_hi": 0.0,
+      "decision": "floor"
+    },
+    {
+      "model": "deepseek-r1-qwen",
+      "size": "1.5B",
+      "domain": "webshop",
+      "comparison": "q8_0",
+      "sr_ref": 0.0,
+      "sr_test": 0.0,
+      "diff_pp": 0.0,
+      "ci90_lo": 0.0,
+      "ci90_hi": 0.0,
+      "decision": "floor"
+    },
+    {
+      "model": "deepseek-r1-qwen",
+      "size": "7B",
+      "domain": "webshop",
+      "comparison": "q4_k_m",
+      "sr_ref": 1.0,
+      "sr_test": 0.7,
+      "diff_pp": -0.3,
+      "ci90_lo": -1.47,
+      "ci90_hi": 0.87,
+      "decision": "floor"
+    },
+    {
+      "model": "deepseek-r1-qwen",
+      "size": "7B",
+      "domain": "webshop",
+      "comparison": "q8_0",
+      "sr_ref": 1.0,
+      "sr_test": 1.06,
+      "diff_pp": 0.06,
+      "ci90_lo": -1.2,
+      "ci90_hi": 1.31,
+      "decision": "floor"
+    },
+    {
+      "model": "ministral3",
+      "size": "3B",
+      "domain": "webshop",
+      "comparison": "q4_k_m",
+      "sr_ref": 29.26,
+      "sr_test": 45.83,
+      "diff_pp": 16.57,
+      "ci90_lo": 12.96,
+      "ci90_hi": 20.19,
+      "decision": "superior"
+    },
+    {
+      "model": "ministral3",
+      "size": "3B",
+      "domain": "webshop",
+      "comparison": "q8_0",
+      "sr_ref": 29.26,
+      "sr_test": 32.61,
+      "diff_pp": 3.36,
+      "ci90_lo": 0.32,
+      "ci90_hi": 6.39,
+      "decision": "non-inferior"
+    },
+    {
+      "model": "ministral3",
+      "size": "8B",
+      "domain": "webshop",
+      "comparison": "q4_k_m",
+      "sr_ref": 50.16,
+      "sr_test": 50.74,
+      "diff_pp": 0.58,
+      "ci90_lo": -2.06,
+      "ci90_hi": 3.22,
+      "decision": "equivalent"
+    },
+    {
+      "model": "ministral3",
+      "size": "8B",
+      "domain": "webshop",
+      "comparison": "q8_0",
+      "sr_ref": 50.16,
+      "sr_test": 49.92,
+      "diff_pp": -0.24,
+      "ci90_lo": -2.24,
+      "ci90_hi": 1.76,
+      "decision": "equivalent"
+    },
+    {
+      "model": "qwen3",
+      "size": "4B",
+      "domain": "webshop",
+      "comparison": "q4_k_m",
+      "sr_ref": 47.58,
+      "sr_test": 44.96,
+      "diff_pp": -2.63,
+      "ci90_lo": -5.73,
+      "ci90_hi": 0.48,
+      "decision": "inconclusive"
+    },
+    {
+      "model": "qwen3",
+      "size": "4B",
+      "domain": "webshop",
+      "comparison": "q8_0",
+      "sr_ref": 47.58,
+      "sr_test": 48.37,
+      "diff_pp": 0.78,
+      "ci90_lo": -1.9,
+      "ci90_hi": 3.47,
+      "decision": "equivalent"
+    },
+    {
+      "model": "qwen3",
+      "size": "8B",
+      "domain": "webshop",
+      "comparison": "q4_k_m",
+      "sr_ref": 14.22,
+      "sr_test": 8.96,
+      "diff_pp": -5.27,
+      "ci90_lo": -8.4,
+      "ci90_hi": -2.14,
+      "decision": "regression"
+    },
+    {
+      "model": "qwen3",
+      "size": "8B",
+      "domain": "webshop",
+      "comparison": "q8_0",
+      "sr_ref": 14.22,
+      "sr_test": 12.88,
+      "diff_pp": -1.34,
+      "ci90_lo": -3.4,
+      "ci90_hi": 0.72,
+      "decision": "equivalent"
+    }
+  ],
+  "webshop_full_reward": [
+    {
+      "model": "deepseek-r1-qwen",
+      "size": "1.5B",
+      "domain": "webshop",
+      "comparison": "q4_k_m",
+      "sr_ref": 0.0,
+      "sr_test": 0.0,
+      "diff_pp": 0.0,
+      "ci90_lo": 0.0,
+      "ci90_hi": 0.0,
+      "decision": "floor"
+    },
+    {
+      "model": "deepseek-r1-qwen",
+      "size": "1.5B",
+      "domain": "webshop",
+      "comparison": "q8_0",
+      "sr_ref": 0.0,
+      "sr_test": 0.0,
+      "diff_pp": 0.0,
+      "ci90_lo": 0.0,
+      "ci90_hi": 0.0,
+      "decision": "floor"
+    },
+    {
+      "model": "deepseek-r1-qwen",
+      "size": "7B",
+      "domain": "webshop",
+      "comparison": "q4_k_m",
+      "sr_ref": 0.33,
+      "sr_test": 0.33,
+      "diff_pp": 0.0,
+      "ci90_lo": -0.78,
+      "ci90_hi": 0.78,
+      "decision": "floor"
+    },
+    {
+      "model": "deepseek-r1-qwen",
+      "size": "7B",
+      "domain": "webshop",
+      "comparison": "q8_0",
+      "sr_ref": 0.33,
+      "sr_test": 0.5,
+      "diff_pp": 0.17,
+      "ci90_lo": -0.83,
+      "ci90_hi": 1.16,
+      "decision": "floor"
+    },
+    {
+      "model": "ministral3",
+      "size": "3B",
+      "domain": "webshop",
+      "comparison": "q4_k_m",
+      "sr_ref": 7.17,
+      "sr_test": 10.83,
+      "diff_pp": 3.67,
+      "ci90_lo": 0.75,
+      "ci90_hi": 6.58,
+      "decision": "non-inferior"
+    },
+    {
+      "model": "ministral3",
+      "size": "3B",
+      "domain": "webshop",
+      "comparison": "q8_0",
+      "sr_ref": 7.17,
+      "sr_test": 8.17,
+      "diff_pp": 1.0,
+      "ci90_lo": -0.91,
+      "ci90_hi": 2.91,
+      "decision": "equivalent"
+    },
+    {
+      "model": "ministral3",
+      "size": "8B",
+      "domain": "webshop",
+      "comparison": "q4_k_m",
+      "sr_ref": 18.83,
+      "sr_test": 15.83,
+      "diff_pp": -3.0,
+      "ci90_lo": -5.41,
+      "ci90_hi": -0.59,
+      "decision": "regression"
+    },
+    {
+      "model": "ministral3",
+      "size": "8B",
+      "domain": "webshop",
+      "comparison": "q8_0",
+      "sr_ref": 18.83,
+      "sr_test": 17.83,
+      "diff_pp": -1.0,
+      "ci90_lo": -2.17,
+      "ci90_hi": 0.17,
+      "decision": "equivalent"
+    },
+    {
+      "model": "qwen3",
+      "size": "4B",
+      "domain": "webshop",
+      "comparison": "q4_k_m",
+      "sr_ref": 18.33,
+      "sr_test": 17.0,
+      "diff_pp": -1.33,
+      "ci90_lo": -4.17,
+      "ci90_hi": 1.51,
+      "decision": "equivalent"
+    },
+    {
+      "model": "qwen3",
+      "size": "4B",
+      "domain": "webshop",
+      "comparison": "q8_0",
+      "sr_ref": 18.33,
+      "sr_test": 17.67,
+      "diff_pp": -0.67,
+      "ci90_lo": -3.37,
+      "ci90_hi": 2.04,
+      "decision": "equivalent"
+    },
+    {
+      "model": "qwen3",
+      "size": "8B",
+      "domain": "webshop",
+      "comparison": "q4_k_m",
+      "sr_ref": 2.5,
+      "sr_test": 2.17,
+      "diff_pp": -0.33,
+      "ci90_lo": -2.29,
+      "ci90_hi": 1.62,
+      "decision": "equivalent"
+    },
+    {
+      "model": "qwen3",
+      "size": "8B",
+      "domain": "webshop",
+      "comparison": "q8_0",
+      "sr_ref": 2.5,
+      "sr_test": 2.33,
+      "diff_pp": -0.17,
+      "ci90_lo": -1.7,
+      "ci90_hi": 1.37,
+      "decision": "equivalent"
+    }
+  ]
+}

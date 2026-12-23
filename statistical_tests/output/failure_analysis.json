@@ -1,0 +1,376 @@
+{
+  "tests": {
+    "turn limit": {
+      "mean": {
+        "bf16": 34.50699045758332,
+        "q8_0": 35.412854655104155,
+        "q4_k_m": 36.547471401075
+      },
+      "friedman_p": 0.1611239401834897,
+      "kendall_w": 0.07606589147286777,
+      "holm_p": {
+        "8v16": 0.5773025547612483,
+        "4v16": 0.5773025547612483,
+        "4v8": 0.5773025547612483
+      }
+    },
+    "wrong result": {
+      "mean": {
+        "bf16": 20.234182098754168,
+        "q8_0": 20.271990740733333,
+        "q4_k_m": 19.60300925927083
+      },
+      "friedman_p": 0.5697828247309231,
+      "kendall_w": 0.023437499999999997,
+      "holm_p": {
+        "8v16": 1.0,
+        "4v16": 1.0,
+        "4v8": 1.0
+      }
+    },
+    "invalid action": {
+      "mean": {
+        "bf16": 13.0606523955125,
+        "q8_0": 12.844036697245834,
+        "q4_k_m": 13.340978593274997
+      },
+      "friedman_p": 0.9459594689068133,
+      "kendall_w": 0.0023148148148127096,
+      "holm_p": {
+        "8v16": 1.0,
+        "4v16": 1.0,
+        "4v8": 1.0
+      }
+    },
+    "task error": {
+      "mean": {
+        "bf16": 9.114197530866667,
+        "q8_0": 9.006944444441666,
+        "q4_k_m": 8.2955246913625
+      },
+      "friedman_p": 0.1353352832366127,
+      "kendall_w": 0.08333333333333333,
+      "holm_p": {
+        "8v16": 0.7531523647659145,
+        "4v16": 0.34755449257779025,
+        "4v8": 0.34755449257779025
+      }
+    },
+    "timeout": {
+      "mean": {
+        "bf16": 2.6865018688416664,
+        "q8_0": 2.2928205345958337,
+        "q4_k_m": 1.6131038339541661
+      },
+      "friedman_p": 0.10495356254412648,
+      "kendall_w": 0.09392655367231574,
+      "holm_p": {
+        "8v16": 0.24808558618018964,
+        "4v16": 0.1604231014634529,
+        "4v8": 0.7298909084206947
+      }
+    },
+    "other system error": {
+      "mean": {
+        "bf16": 1.5664535904333334,
+        "q8_0": 1.030188158333333,
+        "q4_k_m": 1.2600273247166662
+      },
+      "friedman_p": 0.1546382645492548,
+      "kendall_w": 0.07777777777777778,
+      "holm_p": {
+        "8v16": 0.06547282687816063,
+        "4v16": 0.40524321542462394,
+        "4v8": 0.40524321542462394
+      }
+    },
+    "any system error": {
+      "mean": {
+        "bf16": 4.252955459275,
+        "q8_0": 3.3230086929374996,
+        "q4_k_m": 2.8731311586708337
+      },
+      "friedman_p": 0.06441400230404491,
+      "kendall_w": 0.11426767676767619,
+      "holm_p": {
+        "8v16": 0.03919188249920451,
+        "4v16": 0.38597093783371994,
+        "4v8": 0.46030155637941883
+      }
+    },
+    "malformed": {
+      "mean": {
+        "bf16": 43.20972434589583,
+        "q8_0": 43.11021208517917,
+        "q4_k_m": 44.35558245554583
+      },
+      "friedman_p": 0.7975661698307617,
+      "kendall_w": 0.009424603174602723,
+      "holm_p": {
+        "8v16": 1.0,
+        "4v16": 1.0,
+        "4v8": 1.0
+      }
+    }
+  },
+  "share_of_failures_pct": {
+    "bf16": {
+      "turn limit": 40.7091267235719,
+      "wrong result": 34.2275583903949,
+      "invalid action": 9.614482693931151,
+      "task error": 10.421161241909765,
+      "timeout": 3.292374073726667,
+      "other system error": 1.7352968764656223
+    },
+    "q8_0": {
+      "turn limit": 41.79934055581724,
+      "wrong result": 34.715025906735754,
+      "invalid action": 9.495996231747528,
+      "task error": 10.372114931700423,
+      "timeout": 2.4587847385774846,
+      "other system error": 1.1587376354215733
+    },
+    "q4_k_m": {
+      "turn limit": 43.71584699453552,
+      "wrong result": 33.408705483323914,
+      "invalid action": 9.864330130016958,
+      "task error": 9.657056717542869,
+      "timeout": 2.035048049745619,
+      "other system error": 1.3190126248351233
+    }
+  },
+  "count_by_outcome": {
+    "turn limit": 13417,
+    "wrong result": 10880,
+    "success": 8772,
+    "task error": 3237,
+    "invalid action": 3080,
+    "timeout": 828,
+    "other system error": 448
+  },
+  "malformed_pct": {
+    "all": {
+      "bf16": 46.827469657397444,
+      "q4_k_m": 47.37839066525231,
+      "q8_0": 46.6211085801063
+    },
+    "success": {
+      "bf16": 19.806429312132735,
+      "q4_k_m": 21.87074829931973,
+      "q8_0": 19.598502892140186
+    },
+    "failure": {
+      "bf16": 54.548148148148144,
+      "q4_k_m": 54.689023201403785,
+      "q8_0": 54.38373570520966
+    }
+  },
+  "wrong_results_with_empty_answer": {
+    "bf16": {
+      "sum": 1085.0,
+      "mean": 0.29734173746231846
+    },
+    "q4_k_m": {
+      "sum": 1104.0,
+      "mean": 0.311336717428088
+    },
+    "q8_0": {
+      "sum": 1168.0,
+      "mean": 0.3169606512890095
+    }
+  },
+  "turn_limit": {
+    "n": 13417,
+    "looped_pct": 93.26973242900797,
+    "looped_pct_by_quant": {
+      "bf16": 93.41013824884793,
+      "q4_k_m": 93.27586206896552,
+      "q8_0": 93.12598602659455
+    },
+    "looped_or_malformed_pct": 94.49206230901096
+  },
+  "timeouts": {
+    "n": 828,
+    "min_gap_s": 369.457,
+    "median_gap_s": 378.613,
+    "time_share_pct": {
+      "bf16": 20.74475902435331,
+      "q4_k_m": 18.556558412118896,
+      "q8_0": 18.937867935921897
+    }
+  },
+  "cases": {
+    "ministral3 3B webshop": {
+      "outcomes": {
+        "bf16": {
+          "success": 292,
+          "timeout": 11,
+          "turn limit": 273,
+          "wrong result": 24
+        },
+        "q4_k_m": {
+          "success": 476,
+          "timeout": 1,
+          "turn limit": 96,
+          "wrong result": 27
+        },
+        "q8_0": {
+          "success": 339,
+          "timeout": 4,
+          "turn limit": 237,
+          "wrong result": 20
+        }
+      },
+      "malformed_pct": {
+        "bf16": 91.51103565365025,
+        "q4_k_m": 91.15191986644408,
+        "q8_0": 88.42281879194631
+      }
+    },
+    "ministral3 3B dbbench": {
+      "outcomes": {
+        "bf16": {
+          "other system error": 0,
+          "success": 100,
+          "timeout": 21,
+          "turn limit": 509,
+          "wrong result": 270
+        },
+        "q4_k_m": {
+          "other system error": 4,
+          "success": 54,
+          "timeout": 22,
+          "turn limit": 666,
+          "wrong result": 154
+        },
+        "q8_0": {
+          "other system error": 4,
+          "success": 99,
+          "timeout": 7,
+          "turn limit": 512,
+          "wrong result": 278
+        }
+      },
+      "malformed_pct": {
+        "bf16": 67.23549488054607,
+        "q4_k_m": 91.07551487414187,
+        "q8_0": 66.81664791901012
+      }
+    },
+    "qwen3 8B webshop": {
+      "outcomes": {
+        "bf16": {
+          "success": 149,
+          "turn limit": 448,
+          "wrong result": 3
+        },
+        "q4_k_m": {
+          "success": 89,
+          "turn limit": 505,
+          "wrong result": 6
+        },
+        "q8_0": {
+          "success": 130,
+          "turn limit": 461,
+          "wrong result": 9
+        }
+      },
+      "malformed_pct": {
+        "bf16": 97.83333333333334,
+        "q4_k_m": 78.66666666666666,
+        "q8_0": 96.33333333333334
+      }
+    },
+    "qwen3 4B webshop": {
+      "outcomes": {
+        "bf16": {
+          "other system error": 1,
+          "success": 453,
+          "timeout": 3,
+          "turn limit": 129,
+          "wrong result": 14
+        },
+        "q4_k_m": {
+          "other system error": 0,
+          "success": 426,
+          "timeout": 14,
+          "turn limit": 144,
+          "wrong result": 16
+        },
+        "q8_0": {
+          "other system error": 0,
+          "success": 455,
+          "timeout": 8,
+          "turn limit": 119,
+          "wrong result": 18
+        }
+      },
+      "malformed_pct": {
+        "bf16": 4.530201342281879,
+        "q4_k_m": 6.996587030716723,
+        "q8_0": 4.5608108108108105
+      }
+    }
+  },
+  "by_model": {
+    "deepseek-r1-qwen 1.5B": {
+      "wrong result": 36.31400324627416,
+      "turn limit": 27.622841965471444,
+      "task error": 26.250553342186812,
+      "timeout": 4.810388077320348,
+      "other system error": 4.51527224435591,
+      "success": 0.4869411243913236,
+      "malformed_pct": 99.26769731489016
+    },
+    "deepseek-r1-qwen 7B": {
+      "turn limit": 54.980079681274894,
+      "wrong result": 29.68865279622252,
+      "success": 5.002213368747233,
+      "task error": 3.851261620185923,
+      "timeout": 3.659436328759038,
+      "other system error": 1.4460675815257489,
+      "invalid action": 1.3722886232846392,
+      "malformed_pct": 52.76006841859741
+    },
+    "ministral3 3B": {
+      "turn limit": 37.951896119226795,
+      "success": 20.422015641139147,
+      "task error": 14.888593773055925,
+      "invalid action": 13.368747233289065,
+      "wrong result": 11.509517485613104,
+      "timeout": 1.578869706359746,
+      "other system error": 0.2803600413162166,
+      "malformed_pct": 71.4178319049767
+    },
+    "ministral3 8B": {
+      "success": 32.536520584329345,
+      "wrong result": 28.626235797550535,
+      "turn limit": 22.90098863804043,
+      "invalid action": 13.4572819831784,
+      "task error": 1.60838128965619,
+      "timeout": 0.7230337907628744,
+      "other system error": 0.14755791648221928,
+      "malformed_pct": 23.965465912473952
+    },
+    "qwen3 4B": {
+      "success": 47.5136491072746,
+      "wrong result": 27.50479563228567,
+      "turn limit": 19.182529142688505,
+      "invalid action": 4.234912203039693,
+      "timeout": 0.7230337907628744,
+      "task error": 0.6935222074664306,
+      "other system error": 0.14755791648221928,
+      "malformed_pct": 3.4831795177136056
+    },
+    "qwen3 8B": {
+      "turn limit": 35.34012099749152,
+      "wrong result": 26.89980817470857,
+      "success": 23.476464512321087,
+      "invalid action": 13.014608233731739,
+      "timeout": 0.7230337907628744,
+      "task error": 0.4721853327431017,
+      "other system error": 0.07377895824110964,
+      "malformed_pct": 35.72809757548713
+    }
+  }
+}

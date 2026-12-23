@@ -1,0 +1,98 @@
+{
+  "bf16": {
+    "alfworld": {
+      "success_rate": 0.037207,
+      "failure_rate": 0.950561,
+      "error_rate": 0.012232,
+      "energy_per_task": 9871.850918
+    },
+    "dbbench": {
+      "success_rate": 0.206111,
+      "failure_rate": 0.766667,
+      "error_rate": 0.027222,
+      "energy_per_task": 7742.941544
+    },
+    "os": {
+      "success_rate": 0.1277,
+      "failure_rate": 0.767747,
+      "error_rate": 0.104552,
+      "energy_per_task": 14957.216396
+    },
+    "webshop": {
+      "success_rate": 0.382222,
+      "failure_rate": 0.591667,
+      "error_rate": 0.026111,
+      "energy_per_task": 11977.902649
+    },
+    "overall_mean": {
+      "success_rate": 0.18831,
+      "failure_rate": 0.769161,
+      "error_rate": 0.042529,
+      "energy_per_task": 11137.477877
+    }
+  },
+  "q4_k_m": {
+    "alfworld": {
+      "success_rate": 0.036697,
+      "failure_rate": 0.941896,
+      "error_rate": 0.021407,
+      "energy_per_task": 6553.934055
+    },
+    "dbbench": {
+      "success_rate": 0.192778,
+      "failure_rate": 0.788704,
+      "error_rate": 0.018518,
+      "energy_per_task": 4720.058619
+    },
+    "os": {
+      "success_rate": 0.130787,
+      "failure_rate": 0.813658,
+      "error_rate": 0.055556,
+      "energy_per_task": 8398.897066
+    },
+    "webshop": {
+      "success_rate": 0.413333,
+      "failure_rate": 0.567222,
+      "error_rate": 0.019444,
+      "energy_per_task": 7076.620138
+    },
+    "overall_mean": {
+      "success_rate": 0.193399,
+      "failure_rate": 0.77787,
+      "error_rate": 0.028731,
+      "energy_per_task": 6687.37747
+    }
+  },
+  "q8_0": {
+    "alfworld": {
+      "success_rate": 0.035168,
+      "failure_rate": 0.941896,
+      "error_rate": 0.022936,
+      "energy_per_task": 7294.495067
+    },
+    "dbbench": {
+      "success_rate": 0.207592,
+      "failure_rate": 0.779074,
+      "error_rate": 0.013333,
+      "energy_per_task": 5332.338143
+    },
+    "os": {
+      "success_rate": 0.13233,
+      "failure_rate": 0.787037,
+      "error_rate": 0.080633,
+      "energy_per_task": 11397.721081
+    },
+    "webshop": {
+      "success_rate": 0.390555,
+      "failure_rate": 0.593611,
+      "error_rate": 0.015833,
+      "energy_per_task": 8721.09474
+    },
+    "overall_mean": {
+      "success_rate": 0.191411,
+      "failure_rate": 0.775405,
+      "error_rate": 0.033184,
+      "energy_per_task": 8186.412258
+    }
+  }
+}

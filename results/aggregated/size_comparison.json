@@ -1,0 +1,162 @@
+{
+  "1.5B": {
+    "alfworld": {
+      "success_rate": 0.0,
+      "failure_rate": 0.923547,
+      "error_rate": 0.076453,
+      "energy_per_task": 6387.078048
+    },
+    "dbbench": {
+      "success_rate": 0.012222,
+      "failure_rate": 0.909259,
+      "error_rate": 0.078518,
+      "energy_per_task": 5598.100687
+    },
+    "os": {
+      "success_rate": 0.0,
+      "failure_rate": 0.75,
+      "error_rate": 0.25,
+      "energy_per_task": 16589.52731
+    },
+    "webshop": {
+      "success_rate": 0.0,
+      "failure_rate": 0.988333,
+      "error_rate": 0.011667,
+      "energy_per_task": 4494.013842
+    },
+    "overall_mean": {
+      "success_rate": 0.003056,
+      "failure_rate": 0.892785,
+      "error_rate": 0.10416,
+      "energy_per_task": 8267.179972
+    }
+  },
+  "7B": {
+    "alfworld": {
+      "success_rate": 0.0,
+      "failure_rate": 0.963303,
+      "error_rate": 0.036697,
+      "energy_per_task": 5142.817291
+    },
+    "dbbench": {
+      "success_rate": 0.114815,
+      "failure_rate": 0.87,
+      "error_rate": 0.015185,
+      "energy_per_task": 3149.0328
+    },
+    "os": {
+      "success_rate": 0.003858,
+      "failure_rate": 0.910494,
+      "error_rate": 0.085648,
+      "energy_per_task": 9690.248793
+    },
+    "webshop": {
+      "success_rate": 0.013333,
+      "failure_rate": 0.898889,
+      "error_rate": 0.087778,
+      "energy_per_task": 17423.006558
+    },
+    "overall_mean": {
+      "success_rate": 0.033002,
+      "failure_rate": 0.910672,
+      "error_rate": 0.056327,
+      "energy_per_task": 8851.276361
+    }
+  },
+  "3B": {
+    "alfworld": {
+      "success_rate": 0.024465,
+      "failure_rate": 0.975535,
+      "error_rate": 0.0,
+      "energy_per_task": 1779.579301
+    },
+    "dbbench": {
+      "success_rate": 0.093704,
+      "failure_rate": 0.884815,
+      "error_rate": 0.021481,
+      "energy_per_task": 4803.547738
+    },
+    "os": {
+      "success_rate": 0.0,
+      "failure_rate": 0.959877,
+      "error_rate": 0.040123,
+      "energy_per_task": 3506.041682
+    },
+    "webshop": {
+      "success_rate": 0.615,
+      "failure_rate": 0.376111,
+      "error_rate": 0.008889,
+      "energy_per_task": 3454.795035
+    },
+    "overall_mean": {
+      "success_rate": 0.183292,
+      "failure_rate": 0.799084,
+      "error_rate": 0.017623,
+      "energy_per_task": 3385.990939
+    }
+  },
+  "8B": {
+    "alfworld": {
+      "success_rate": 0.019878,
+      "failure_rate": 0.980122,
+      "error_rate": 0.0,
+      "energy_per_task": 2512.624184
+    },
+    "dbbench": {
+      "success_rate": 0.262222,
+      "failure_rate": 0.737407,
+      "error_rate": 0.00037,
+      "energy_per_task": 2837.375832
+    },
+    "os": {
+      "success_rate": 0.20679,
+      "failure_rate": 0.750772,
+      "error_rate": 0.042438,
+      "energy_per_task": 6227.199769
+    },
+    "webshop": {
+      "success_rate": 0.501389,
+      "failure_rate": 0.498611,
+      "error_rate": 0.0,
+      "energy_per_task": 3620.875098
+    },
+    "overall_mean": {
+      "success_rate": 0.24757,
+      "failure_rate": 0.741728,
+      "error_rate": 0.010702,
+      "energy_per_task": 3799.518721
+    }
+  },
+  "4B": {
+    "alfworld": {
+      "success_rate": 0.153925,
+      "failure_rate": 0.846075,
+      "error_rate": 0.0,
+      "energy_per_task": 29105.837072
+    },
+    "dbbench": {
+      "success_rate": 0.467778,
+      "failure_rate": 0.53,
+      "error_rate": 0.002222,
+      "energy_per_task": 16365.243724
+    },
+    "os": {
+      "success_rate": 0.364197,
+      "failure_rate": 0.614969,
+      "error_rate": 0.020833,
+      "energy_per_task": 27267.451762
+    },
+    "webshop": {
+      "success_rate": 0.741111,
+      "failure_rate": 0.244444,
+      "error_rate": 0.014444,
+      "energy_per_task": 22937.669424
+    },
+    "overall_mean": {
+      "success_rate": 0.431753,
+      "failure_rate": 0.558872,
+      "error_rate": 0.009375,
+      "energy_per_task": 23919.050495
+    }
+  }
+}
